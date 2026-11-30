@@ -1,0 +1,47 @@
+{
+  "name": "pi-claude-style",
+  "version": "0.1.0",
+  "description": "Claude Code style transcript for the pi coding agent: ⏺ tool headers, ⎿ one-line summaries, no thinking placeholders.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "claude-code",
+    "tui"
+  ],
+  "license": "MIT",
+  "author": "pi-harness",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pi-harness/pi-claude-style.git"
+  },
+  "homepage": "https://github.com/pi-harness/pi-claude-style#readme",
+  "bugs": {
+    "url": "https://github.com/pi-harness/pi-claude-style/issues"
+  },
+  "type": "module",
+  "files": [
+    "extensions/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/claude-style.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-tui": "1.7.0"
+  }
+}
